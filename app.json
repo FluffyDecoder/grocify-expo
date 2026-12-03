@@ -36,7 +36,8 @@
           "image": "./assets/images/image3.jpg",
           "imageWidth": 76
         }
-      ]
+      ],
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,
